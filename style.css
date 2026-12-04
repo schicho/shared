@@ -25,7 +25,7 @@ body {
     color: #191919;
     font-family: 'FreeSans', sans-serif;
     font-optical-sizing: auto;
-    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    font-size: 1.1rem;
     font-style: normal;
     line-height: 1.6;
     padding: 4rem;
@@ -52,7 +52,7 @@ section {
 }
 
 h1 {
-    font-size: clamp(4rem, 14vw, 6.5rem);
+    font-size: clamp(4rem, 14vw, 5.5rem);
     font-weight: 700;
     line-height: 1.1;
     margin-bottom: 0;
